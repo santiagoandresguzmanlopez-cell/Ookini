@@ -1,0 +1,67 @@
+body {
+    background-color: #F2E6D5;
+    font-family: serif;
+    color: black
+}
+
+h1 {
+    color:#7A4B2A;
+    font-size: 2.5rem;
+}
+
+header{
+    padding: 1.5rem 2rem;
+border-bottom: 1px solid black
+
+}
+
+nav a {
+color: #2E3A2C
+
+}
+main {
+padding: 3rem; 
+padding: 2rem;
+max-width: 800px;
+margin: auto;
+}
+
+.metodo-titulo {
+font-size: 1.1rem;
+letter-spacing: 0.05em;
+text-transform: uppercase;
+margin-bottom:0.25rem;
+color:#6B7A4E
+
+}
+.precio{
+    font-weight: hold;
+    color:#6F7A3C
+}
+
+footer {
+    padding: 3rem;
+    border-bottom: 1px black ;
+}
+
+#contador-tazas {
+font-size: 1.5rem;
+font-weight: bold;
+color: #7A4B2A;
+
+}
+
+#boton-reservar {
+display:block;
+margin-top: 2rem;
+padding:0.5rem 1.25rem;
+background-color: #2E3A2C;
+color:beige;
+border: beige;
+font-family: 'Courier New', Courier, monospace;
+font-size: 1rem;
+cursor: pointer;
+
+
+
+}
